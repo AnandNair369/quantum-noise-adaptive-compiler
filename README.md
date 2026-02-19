@@ -67,10 +67,5 @@ J(C)=\log(ESP(C))-\lambda \cdot N_{2Q}-\mu \cdot depth(C)
 
 ---
 
-## Interview talking points (Quantum Software / Compiler / QML systems)
-- Noise‑aware objective, not just gate count
-- Custom IR + correctness‑preserving passes
-- Greedy vs anneal ablations
-- Per‑edge 2Q rates (hardware‑aware scoring)
 
 MIT License.
